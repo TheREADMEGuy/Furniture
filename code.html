@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>FURNITURE: Japandi Luxury Landing Page</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,100..900;1,100..900&amp;family=Noto+Sans:ital,wght@0,100..900;1,100..900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#6dec13",
+                        "background-light": "#F5F5DC", // Warm Oatmeal
+                        "background-dark": "#182210",
+                        "charcoal": "#141811",
+                        "sage": "#8A9A5B",
+                    },
+                    fontFamily: {
+                        "display": ["Noto Serif", "serif"],
+                        "sans": ["Noto Sans", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0px", 
+                        "lg": "2px", 
+                        "xl": "4px", 
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+<style>body {
+    cursor: none
+    }
+.custom-cursor {
+    width: 40px;
+    height: 40px;
+    border: 1px solid #141811;
+    border-radius: 50%;
+    position: fixed;
+    pointer-events: none;
+    z-index: 9999;
+    transition: transform 0.1s ease-out, background-color 0.2s ease
+    }
+.mix-blend-diff {
+    mix-blend-mode: difference
+    }
+.grain-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+    z-index: 50;
+    opacity: 0.03;
+    background-image: url(https://lh3.googleusercontent.com/aida-public/AB6AXuCqsnpK7-vmhGzF-5LsZd8Axnr8nYT9XUz68xatn2Oq6IK8xdkoaU4l1H6vP7mnKW-DppNn7bOveIvxdH7-_mssKtoEJeT5yVBy4xbloif3ou3cQwPlMlHkIGN7b0rToO2XwWaliVmHLkb8K09Af4MtEvKSKrphP1qz0QXQC263M6Sk6oaFPEPWHqc2-GpmJ3FrjE_Olc4y8YAER9MjkVO8U-ETUnHbrOtXdkNHhO6g6OGRA7vfzrKGvYGwMekvGo6uUwnKF1VQapA)
+    }
+.section-padding {
+    padding-top: 150px;
+    padding-bottom: 150px
+    }
+/* Sticky nav blur */
+.glass-nav {
+    backdrop-filter: blur(8px);
+    background-color: rgba(245, 245, 220, 0.8)
+    }</style>
+</head>
+<body class="bg-background-light dark:bg-background-dark text-charcoal dark:text-white font-sans selection:bg-primary/30">
+<div class="grain-overlay"></div>
+<div class="custom-cursor hidden md:block"></div>
+<!-- Navigation -->
+<header class="fixed top-0 left-0 w-full z-50 glass-nav border-b border-charcoal/5">
+<div class="max-w-[1440px] mx-auto px-10 h-16 flex items-center justify-between">
+<div class="flex items-center gap-2">
+<span class="text-primary material-symbols-outlined scale-75">circle</span>
+<h1 class="font-display font-bold tracking-widest text-lg">FURNITURE</h1>
+</div>
+<nav class="hidden md:flex gap-12 text-xs uppercase tracking-[0.2em] font-medium">
+<a class="hover:text-primary transition-colors" href="#">Archive</a>
+<a class="hover:text-primary transition-colors" href="#">Materials</a>
+<a class="hover:text-primary transition-colors" href="#">Inquire</a>
+</nav>
+<div class="flex items-center gap-6">
+<button class="bg-charcoal text-white px-6 py-2 text-xs uppercase tracking-widest hover:bg-primary hover:text-charcoal transition-all">
+                    Inquire
+                </button>
+</div>
+</div>
+</header>
+<main>
+<!-- Hero Section -->
+<section class="relative h-screen w-full flex items-center justify-center overflow-hidden">
+<div class="absolute inset-0 z-0">
+<div class="w-full h-full bg-cover bg-center" data-alt="Serene living space with a minimalist lounge chair focal point" style='background-image: linear-gradient(rgba(0,0,0,0.1), rgba(0,0,0,0.2)), url("https://lh3.googleusercontent.com/aida-public/AB6AXuDi3fKqkkAYzp6O5q4y1LicxO76VCZpwM53-G21SaZu3L8gMtmgZBvUn5S-3TTF6NpLK-edykIaz_jfkIVI1yQTWcTi1JeDE1AopQYhJ6BOxuVILlAwLYIIrHjEN9kiABFtt4Ghr6kCY4A5ygv7SaKPtJDBYW6B86exVBKWPlcRVlCxiehDAetYvPJF9e0Z7YzQW322Sw3Zez6UG_MDvgozBbGko-Rk9Og4vbB8cKmeweWr7glhsH4AGnG0lRhonwcvOVF9knfSDQs");'></div>
+</div>
+<div class="relative z-10 text-center px-4">
+<h2 class="font-display text-white text-6xl md:text-8xl font-light leading-tight mb-6">
+                    FURNITURE: <br/> <span class="italic font-normal">Essential Forms</span>
+</h2>
+<p class="text-white/90 max-w-xl mx-auto text-lg font-light leading-relaxed mb-10">
+                    A statement on the intersection of Japanese craft <br class="hidden md:block"/> and Scandinavian functionality.
+                </p>
+<div class="flex justify-center gap-4">
+<button class="bg-primary text-charcoal px-8 py-4 text-sm font-bold tracking-widest uppercase flex items-center gap-2">
+                        View Collection
+                        <span class="material-symbols-outlined text-sm">arrow_forward</span>
+</button>
+</div>
+</div>
+<div class="absolute bottom-10 left-1/2 -translate-x-1/2 animate-bounce">
+<span class="material-symbols-outlined opacity-50">keyboard_double_arrow_down</span>
+</div>
+</section>
+<!-- The Collection -->
+<section class="section-padding px-10 max-w-[1440px] mx-auto">
+<div class="mb-20 flex justify-between items-end border-b border-charcoal/10 pb-6">
+<div>
+<span class="text-xs uppercase tracking-[0.3em] text-sage font-bold mb-2 block">Series 01</span>
+<h3 class="font-display text-4xl font-light">The Collection</h3>
+</div>
+<p class="text-sm max-w-xs text-charcoal/60 leading-relaxed">
+                    Designed for stillness. Each piece is hand-finished in our Kyoto studio using sustainably harvested white oak.
+                </p>
+</div>
+<div class="grid grid-cols-12 gap-6 items-start">
+<!-- Large Vertical -->
+<div class="col-span-12 md:col-span-5 flex flex-col gap-4">
+<div class="aspect-[4/5] bg-cover bg-center" data-alt="Nara Lounge Chair in soft linen and white oak" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDlXeenM0iTpYavwAdWVyHAROsKWl8iQ1cmLQs2MJdn4QVAUOKsn0LIoI9WwbXIEEuQWINgaPw1Qo0A0iopMGpbcKxmDEhF17G-1jIZPEhDX89hBxIIErnH1NqB-za4R0JZgUL5a9kqG6aAsCppaQV5DERow9Ta4IxFPf01Q5qsl4ElkAkJer7TBFIKYUx_-h-V4Lr5CqdsD5qhSchuVCuEI_EMntyVm3Q5xjWNo5vXMDeRjZ2VYF5eabKzxsoxcrlhDdN47pG1y8A");'></div>
+<div class="flex justify-between items-center py-2">
+<span class="font-display text-xl">Nara Lounge Chair</span>
+<span class="text-xs tracking-tighter">001</span>
+</div>
+</div>
+<!-- Middle Grid -->
+<div class="col-span-12 md:col-span-7 grid grid-cols-2 gap-6">
+<div class="col-span-2 md:col-span-1 flex flex-col gap-4 pt-20">
+<div class="aspect-square bg-cover bg-center" data-alt="Solid Oak Low-Table with organic grain" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuA9dNcJ7qYORVVsEM71LQ9f1KJgoKB1qTMN8mZdf8RsseOOkZ_5sE-tVf0UVt-XYBwP8NXa5j3ebqyNkO5y1GmkbDSFbd1btx-SvnPsFxUJ9XUHHgQx7Pe6NvYBVXgFsmZjN0an0TdZxVPaVzcjG46G4knmhjE8xA7ewh76ZtTSGZlXhVPyGOMOHm_WiC3svZ6MKtcB9n05RcFqiaHT13LARjJBETtmeYeyBGVOScVJlNeNuik01vtz9QFEN4y7xuyDK6OgBOTF8ig");'></div>
+<div class="flex justify-between items-center py-2">
+<span class="font-display text-xl">Solid Oak Low-Table</span>
+<span class="text-xs tracking-tighter">002</span>
+</div>
+</div>
+<div class="col-span-2 md:col-span-1 flex flex-col gap-4">
+<div class="aspect-[3/4] bg-cover bg-center" data-alt="Linen Daybed in charcoal gray" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDn0VguieGQxWpLZkDmwTc1bko0GPQsNe4GUdx5ohTp9cjo_w5tjQu8MjVyWIUYAQLQQyGhTYpSMVGXCAoQJGgCZ7zjFsjygUqccRVj5MY5lqUuQpnxYMbwBtfwXsr70gqW2hmwEeC4-f7Gz13bh1L7_lXgX72SyF4czP3f5qDEGpQbrLjNXToBKnS1MkBgWU5ZmhnQLj5I3Onmht0ya5UTTfDENTaL6N2A377aUPq8NnRozPOU_CKsD6KQ-3sCkG96grSjSDd1tt4");'></div>
+<div class="flex justify-between items-center py-2">
+<span class="font-display text-xl">Linen Daybed</span>
+<span class="text-xs tracking-tighter">003</span>
+</div>
+</div>
+<div class="col-span-2 flex flex-col gap-4 mt-6">
+<div class="aspect-[16/9] bg-cover bg-center" data-alt="Kyoto Sideboard minimalist detail" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBOL5W2i63lMKt_9VWdMx-w9tKrpRi-PKqGbrG6_qa_kMuTcp4tzTBNWGR2JB_fkn7nIcZgMjLWU1WVob9bbCyKQFEr9t5JtTxEb4g6Xsj15saTjODTVT8RW-ZHvE3_WtEATYSQugoYyJT3SmXdouKw6InKXNdRy37_yjW18_r-Or178_xSuP3jXc9Abei3TE76SW1Imd7OQSzgh-oaYqJc3xD0ZuHaOOhwQ65JBEuB-h7fTHMUWdkME7pX67JPXL_g1IpJYmkm68o");'></div>
+<div class="flex justify-between items-center py-2">
+<span class="font-display text-xl">Kyoto Sideboard</span>
+<span class="text-xs tracking-tighter">004</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Materiality Section -->
+<section class="bg-charcoal text-white section-padding overflow-hidden">
+<div class="max-w-[1440px] mx-auto px-10 grid grid-cols-1 md:grid-cols-2 gap-20 items-center">
+<div class="relative group">
+<div class="aspect-square w-full bg-cover bg-center grayscale opacity-80 group-hover:grayscale-0 transition-all duration-700" data-alt="Macro photography of white oak wood grain" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCbM3d1nDj5InLJnjCaByCHe6oDrUR2XOmWER77lcHhMQk260YgZ-17vwirz7wPt68tmmDfHGuC0_lcDgS2iDhKXPJlI42cngfFbWN2MyijQ_cFOaur0y1FFoLYieNgrD8rkPmcwnNCd7a6hqXDTib15rZQ0zxsNU_awzKKFhq3PpC5rKzxPYqhSPwnfA8EW0CMOLQqwrgpUutuM00sR8WaX8smhVkjc9hJUS6hWJA96uiKoqtQoyGlRgxEX-dBo1pmj-2hwXhQYtE");'></div>
+<div class="absolute -bottom-8 -right-8 bg-primary p-8 hidden md:block">
+<span class="text-charcoal font-display text-2xl">White Oak</span>
+</div>
+</div>
+<div>
+<span class="text-xs uppercase tracking-[0.3em] text-primary font-bold mb-6 block">Materiality</span>
+<h3 class="font-display text-5xl md:text-6xl font-light mb-8 leading-tight">Tactile <br/>Honesty</h3>
+<p class="text-white/60 text-lg leading-loose mb-10 max-w-md">
+                        We believe in materials that age gracefully. Our white oak is sourced from certified regenerative forests, and our linens are hand-loomed in small batches to ensure a distinct tactile signature.
+                    </p>
+<div class="flex flex-col gap-6 border-l border-white/20 pl-8">
+<div>
+<h4 class="font-display text-xl mb-1">Sustainable Sourcing</h4>
+<p class="text-sm text-white/40">Traceable from forest to floor.</p>
+</div>
+<div>
+<h4 class="font-display text-xl mb-1">Natural Finishes</h4>
+<p class="text-sm text-white/40">Breathable oils and organic dyes.</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- The Studio -->
+<section class="section-padding px-10">
+<div class="max-w-[1440px] mx-auto">
+<div class="relative w-full aspect-[21/9] bg-charcoal/5 flex items-center justify-center overflow-hidden">
+<div class="absolute inset-0 bg-cover bg-center grayscale opacity-30" data-alt="Grayscale image of a craftsman working with wood" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuANmeEMGntRx28t3mYTsiwQBS50zu41idpE6ObQr6l4B6EUaIJQkVzyASRB_KEcbE-bF35eU3SIM0CZ7rwvvBs8or-zEDZdTkOc42usGOjBP8TZHXmVFeYNoh0OP4NKF_ckos3XBAUY6GQM2s24nOiqd8oTGMJi0yIOiq0VKbAmHUadHitBKfgIeDjNBvoo17OoBH7uFSMLcGWn1zxKHfvC9ZClrF_idqnptHzPwxdDR81h6JQSVxtRMCSi1-47xtX6VzSsbdgxw48");'></div>
+<div class="relative z-10 flex flex-col items-center gap-4 text-center">
+<button class="w-20 h-20 rounded-full border border-charcoal/20 flex items-center justify-center bg-background-light/80 hover:bg-primary transition-all">
+<span class="material-symbols-outlined text-3xl">play_arrow</span>
+</button>
+<span class="text-xs uppercase tracking-widest flex items-center gap-2">
+<span class="w-2 h-2 rounded-full bg-primary animate-pulse"></span>
+                            Live from the Kyoto Studio
+                        </span>
+</div>
+</div>
+<div class="mt-16 flex flex-col md:flex-row justify-between gap-12">
+<h3 class="font-display text-4xl font-light max-w-sm">Crafting the <br/>Quiet Space</h3>
+<div class="max-w-xl">
+<p class="text-lg text-charcoal/80 leading-relaxed mb-6 italic">
+                            "Design is not just what it looks like and feels like. Design is how it makes you feel in the silence of your own home."
+                        </p>
+<p class="text-sm text-charcoal/50 uppercase tracking-widest font-bold">— Kenzo Matsui, Founder</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Newsletter Footer -->
+<footer class="bg-charcoal text-white pt-32 pb-16">
+<div class="max-w-[1440px] mx-auto px-10">
+<div class="grid grid-cols-12 gap-10 mb-32">
+<div class="col-span-12 md:col-span-6">
+<h4 class="font-display text-4xl mb-8">Join the Circle</h4>
+<p class="text-white/50 mb-10 max-w-sm">Receive occasional notes on new collections, materials, and studio philosophies.</p>
+<form class="flex w-full">
+<input class="bg-white/5 border-none focus:ring-1 focus:ring-primary text-white w-full py-4 px-6 text-sm placeholder:text-white/20" placeholder="Email Address" type="email"/>
+<button class="bg-primary text-charcoal px-10 font-bold text-xs uppercase tracking-widest hover:bg-white transition-colors" type="submit">Join</button>
+</form>
+</div>
+<div class="col-span-12 md:col-span-2 md:col-start-8">
+<h5 class="text-xs uppercase tracking-widest text-primary mb-6">Explore</h5>
+<ul class="flex flex-col gap-4 text-sm text-white/60">
+<li><a class="hover:text-white" href="#">The Collection</a></li>
+<li><a class="hover:text-white" href="#">Studio Philosophy</a></li>
+<li><a class="hover:text-white" href="#">Materials</a></li>
+<li><a class="hover:text-white" href="#">Archive</a></li>
+</ul>
+</div>
+<div class="col-span-12 md:col-span-2">
+<h5 class="text-xs uppercase tracking-widest text-primary mb-6">Support</h5>
+<ul class="flex flex-col gap-4 text-sm text-white/60">
+<li><a class="hover:text-white" href="#">Shipping</a></li>
+<li><a class="hover:text-white" href="#">Inquiries</a></li>
+<li><a class="hover:text-white" href="#">Press</a></li>
+<li><a class="hover:text-white" href="#">Terms</a></li>
+</ul>
+</div>
+</div>
+<div class="flex flex-col md:flex-row justify-between items-center pt-8 border-t border-white/5 text-[10px] uppercase tracking-[0.4em] text-white/30">
+<p>© 2024 FURNITURE. All rights reserved.</p>
+<div class="flex gap-8 mt-4 md:mt-0">
+<a class="hover:text-white" href="#">Instagram</a>
+<a class="hover:text-white" href="#">Pinterest</a>
+</div>
+</div>
+</div>
+</footer>
+</main>
+<script>
+        const cursor = document.querySelector('.custom-cursor');
+        document.addEventListener('mousemove', e => {
+            cursor.style.left = e.clientX - 20 + 'px';
+            cursor.style.top = e.clientY - 20 + 'px';
+        });
+
+        document.querySelectorAll('a, button').forEach(el => {
+            el.addEventListener('mouseenter', () => {
+                cursor.style.transform = 'scale(0.5)';
+                cursor.style.backgroundColor = 'rgba(109, 236, 19, 0.4)';
+                cursor.style.borderColor = 'transparent';
+            });
+            el.addEventListener('mouseleave', () => {
+                cursor.style.transform = 'scale(1)';
+                cursor.style.backgroundColor = 'transparent';
+                cursor.style.borderColor = '#141811';
+            });
+        });
+    </script>
+</body></html>
